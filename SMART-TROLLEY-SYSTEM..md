@@ -23,10 +23,11 @@
 | -- | -- | -- |
 
 ## 1.3 Identifying Client's Objectives.
+
 **Step 1: Prepare a list of design objectives.**
 
 
-                                                 Table 3: Objectives Identified
+                                                 Table 3: Objectives Identified.
 
 
 | Sl.No | Objectives |
@@ -39,3 +40,28 @@
 ## 1.4 Identify Constraints.
 
 **Step 2: Prepare a list of Design Constraints.**
+
+
+                                                Table 4: Identified Constraints.
+
+
+| Sl.No | Constraints |
+| -- | -- |
+
+### Problem Definition Version 1.2 :- ###
+>__
+
+## 1.5 Establish Functions. ##
+
+**Step 1: Prepare a list of Design Functions.**
+
+
+                                                  Table 5: Identified Functions.
+
+
+| Sl.No | Functions |
+| -- | -- |
+
+
+### Problem Definition Version 1.3 :- ###
+>__

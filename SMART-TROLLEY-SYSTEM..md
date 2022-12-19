@@ -68,8 +68,8 @@
 |01| 1.5 qubic feet|
 |02| approx to Rs.4000|
 |03| 5 to 6 kg|
-|04| 
-
+|04| max 15kg it should carry|
+|05| max material 10|
 ### Problem Definition Version 1.2 :- ###
 >__
 

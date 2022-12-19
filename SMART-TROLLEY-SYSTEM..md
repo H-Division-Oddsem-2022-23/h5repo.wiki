@@ -10,9 +10,20 @@
 
 
 
-|Sl.No | Questions | Answer | Objective/Function/Constraint|
-| -- | -- | -- | -- |
-
+|Sl.No | Questions | Answer | Objective|Function|Constraint|
+| -- | -- | --| --- |---|----|
+|01|what should be the size of the system|1.5 cubic feet|||yes|
+|02|how much should be the waight|easy to move light weight|||yes|
+|03|what should be the budget of the system|approx to rs.4000|||yes|
+|04|should the machine be fully automatic or semiautomatic|semiAutomatic||yes||
+|05|how much weight should trolly hold| 5 to 6 kg|||yes|
+|06|should the trolly have the display| LCD display| yes|||
+|07|what are the payment procedure|both online and offline| yes|||
+|08|should it have a bill printer| Yes ||yes||
+|09|should it have a product scanner| RFID scanner ||yes||
+|10|should it show the steps| Yes ||yes||
+|11|should the system sence the product| it should sence ||yes||
+|12|should the machine have a count| it should take a count ||yes||
 ## 1.2 Basic Survey and Requirements.
 
 
@@ -21,18 +32,25 @@
 
 | Sl.No | Observation from Surveys | Requirements |
 | -- | -- | -- |
+|01|weight of machine | it should be easy to carry and transportable|
+|02|cost| machine should be built with minimum budget|
+|03|maximum materials to carry| not much heavy max 10 materials|
+|04|materials to be used| materials to be used non toxic and light weight|
+|05|size of machine| not much long easy to moviable|
 
 ## 1.3 Identifying Client's Objectives.
 
 **Step 1: Prepare a list of design objectives.**
-
 
                                                  Table 3: Objectives Identified.
 
 
 | Sl.No | Objectives |
 | -- | -- |
-
+|01|LSD display |
+|02| both offline and online|
+|03| easy to move|
+|04| should  not be a harmfull machine|
 
 ### Problem Definition Version 1.1 :- ###
 >_Design a Semi-Automatic Smart Trolley System, which is able to take a count of Items Present in a Cart and Print Total Bill Amount , It should be Handy to Use (user-friendly)._
@@ -47,6 +65,10 @@
 
 | Sl.No | Constraints |
 | -- | -- |
+|01| 1.5 qubic feet|
+|02| approx to Rs.4000|
+|03| 5 to 6 kg|
+|04| 
 
 ### Problem Definition Version 1.2 :- ###
 >__
@@ -61,6 +83,12 @@
 
 | Sl.No | Functions |
 | -- | -- |
+|01|semiautomatic|
+|02|RFID scanner|
+|03| it should be sence|
+|04| it should take a count|
+|05| it should print bill|
+|06| calculate the total ammount|
 
 
 ### Problem Definition Version 1.3 :- ###

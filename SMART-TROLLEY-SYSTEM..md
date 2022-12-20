@@ -47,7 +47,7 @@
 
 | Sl.No | Objectives |
 | -- | -- |
-|01|LSD display |
+|01|LCD display |
 |02| both offline and online|
 |03| easy to move|
 |04| should  not be a harmfull machine|

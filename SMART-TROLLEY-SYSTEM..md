@@ -86,7 +86,7 @@ Budget should be aprox 4000/--. and it should sence the products and display the
 | -- | -- |
 |01|semiautomatic|
 |02|RFID scanner|
-|03| it should be sence|
+|03| it should sense|
 |04| it should take a count|
 |05| it should print bill|
 |06| calculate the total ammount|

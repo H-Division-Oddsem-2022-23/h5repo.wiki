@@ -71,8 +71,8 @@
 |04| max 15kg it should carry|
 |05| max material 10|
 ### Problem Definition Version 1.2 :- ###
->__Design a semiautomatic billing smart trolly, which is able to move automatic and print bill and display the materials. It should be portable and user friendly.Machine must not exceed the volume 1.5 cubic feet, shold be able to carry max 15kgs and count max 10 materials.
-Budget should be aprox 4000/--. and it should sence the products and display the product name.
+>_Design a semiautomatic billing smart trolly, which is able to move automatic and print bill and display the materials. It should be portable and user friendly.Machine must not exceed the volume 1.5 cubic feet, shold be able to carry max 15kgs and count max 10 materials.
+Budget should be aprox 4000/--. and it should sence the products and display the product name._
 
 ## 1.5 Establish Functions. ##
 
@@ -93,4 +93,4 @@ Budget should be aprox 4000/--. and it should sence the products and display the
 
 
 ### Problem Definition Version 1.3 :- ###
->__ Design a semiautomatic billing smart trolly, which is able to move automic and print bill and display the materials. It should be portable and user friendly. machine must not exceed the volume1.5 cubic feet, should be able to carry max 15kgs and count max 10 materials. budget should be aprox 4000/--, and it should sence the product and display the product name and calculate the total ammount.
+>_Design a semiautomatic billing smart trolly, which is able to move automic and print bill and display the materials. It should be portable and user friendly. machine must not exceed the volume1.5 cubic feet, should be able to carry max 15kgs and count max 10 materials. budget should be aprox 4000/--, and it should sence the product and display the product name and calculate the total ammount._

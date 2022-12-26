@@ -48,7 +48,7 @@
 | Sl.No | Objectives |
 | -- | -- |
 |01|LCD display |
-|02| both offline and online|
+|02| both offline and Online|
 |03| easy to move|
 |04| should  not be a harmfull machine|
 
@@ -93,4 +93,4 @@ Budget should be aprox 4000/--. and it should sence the products and display the
 
 
 ### Problem Definition Version 1.3 :- ###
->_Design a semiautomatic billing smart trolly, which is able to move automic and print bill and display the materials. It should be portable and user friendly. machine must not exceed the volume1.5 cubic feet, should be able to carry max 15kgs and count max 10 materials. budget should be aprox 4000/--, and it should sence the product and display the product name and calculate the total ammount._
+>_Design a semiautomatic billing smart trolly, which is able to move automic and print bill and display the materials. It should be portable and user friendly. machine must not exceed the volume1.5 cubic feet, should be able to carry max 15kgs and count max 10 materials. budget should be aprox 4000/--, and it should sense the product and display the product name and calculate the total ammount._

@@ -1,4 +1,4 @@
-# 1. PROBLEM DEFINATION.
+## 1. PROBLEM DEFINATION.
 
 ## **Need Statement :**
 > _Automated Smart Trolley System aim is to eliminate all the inconveniences as possible from the systems and to make a system, which is consumer kindly, customer-friendly and high performing. The system’s aim would be consumer convenience and an overall time efficiency and high performance._

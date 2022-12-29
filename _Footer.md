@@ -21,12 +21,4 @@
 |03|chassisis material|Steel plate chassis|Steel wire|Steel tube|Plastic |
 |04|Type of reader|RFID|Bar code|QR code| |
 |05|bill printer|||||
- 
-## 3.4 Means morphological chart Diagram.
-|SI.No|Function|Means1|Means2|Means3|Means4|
-|---|----|-----|-----|-----|----|
-|01|Basket|||||
-|02|Wheel|||||
-|03|chassisis material|||||
-|04|reader|||||
-|05|Bill printer|||||
+

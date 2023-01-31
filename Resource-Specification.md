@@ -1,12 +1,12 @@
 # mass calculation
-1.mass of caster wheel=Mw=0.018kg
-2.mass of external load =Ml=0.3kg
-3.mass of tyer=Mt=0.033kg
-4.mass of motor=0.3kg
-5.density of plastic=0.92g/cm^3
-6.volume of side of trolley=length*width*thickness
-                           =45.72cm*30.48cm*5.08cm
-                           =7,079.211cm^3
+|1.mass of caster wheel=Mw=0.018kg|
+|2.mass of external load =Ml=0.3kg|
+|3.mass of tyer=Mt=0.033kg|
+|4.mass of motor=0.3kg|
+|5.density of plastic=0.92g/cm^3|
+|6.volume of side of trolley=length*width*thickness|
+ |                          =45.72cm*30.48cm*5.08cm|
+ |                          =7,079.211cm^3|
 7.mass of side of trolley=Ms=volume of side*density of plastic
                          = 7,079.211cm^3*0.92g/cm^3
                          = 6,512.87g

@@ -45,8 +45,8 @@
        = 2.726kg_cm 
 So we decided to use a 60 RPM motor
 # Power calcutation
-DC Motor-12V
-Ardino-5V
+         DC Motor-12V
+         Ardino-5V
 # For 12V Adapter
        =current for DC motor=300mA*No of DC motor
                             =300mA*4
